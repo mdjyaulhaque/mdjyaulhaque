@@ -11,9 +11,9 @@
 
 - 🤝 I’m looking for help with **Full-Stack Development & Advanced AI Projects**
 
-- 👨‍💻 All of my projects are available at [[My Portfolio](https://github.com/mdjyaulhaque)]([My Portfolio](https://github.com/mdjyaulhaque))
+- 👨‍💻 All of my projects are available at ([My Portfolio](https://github.com/mdjyaulhaque))
 
-- 📝 I regularly write articles on [(Coming Soon)]((Coming Soon))
+- 📝 I regularly write articles on ((Coming Soon))
 
 - 💬 Ask me about **C++, Java and Basic Python**
 
